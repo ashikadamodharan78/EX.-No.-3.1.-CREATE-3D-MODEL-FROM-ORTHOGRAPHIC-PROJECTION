@@ -32,10 +32,10 @@ To create a 3D model from given orthographic projection.
 8.Check the final model using the Isometric View.
 
 ## INPUT:
-<img width="400" height="400" alt="Screenshot 2026-11-30 183352" src="https://github.com/user-attachments/assets/ae34377c-7792-445b-aeff-95755c8ea14a" />
+<img width="300" height="200" alt="Screenshot 2026-11-30 183352" src="https://github.com/user-attachments/assets/ae34377c-7792-445b-aeff-95755c8ea14a" />
 
 ## OUTPUT:
-<img width="400" height="400" alt="Screenshot 2026-11-30 183552" src="https://github.com/user-attachments/assets/bb06981f-1896-4fdb-92ee-df0b274bd3b5" />
+<img width="300" height="200" alt="Screenshot 2026-11-30 183552" src="https://github.com/user-attachments/assets/bb06981f-1896-4fdb-92ee-df0b274bd3b5" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
